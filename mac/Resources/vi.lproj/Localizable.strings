@@ -757,7 +757,7 @@
 "Nothing else is in progress." = "Không có việc nào khác đang thực hiện.";
 "Nothing finished yet." = "Chưa hoàn thành việc nào.";
 "Nothing in progress." = "Không có việc nào đang thực hiện.";
-"Nothing is waiting in To Do." = "Không có việc nào đang chờ ở cột Cần làm.";
+"Nothing is waiting in To Do." = "Không có việc nào đang chờ ở cột To Do.";
 "Nothing overdue." = "Không có việc nào quá hạn.";
 "One of %@ things is done." = "Một trong %@ việc đã xong.";
 "One per line" = "Mỗi dòng một mục";
@@ -777,7 +777,7 @@
 "refused" = "bị từ chối";
 "renumbered" = "đã đánh số lại";
 "synced" = "đã đồng bộ";
-"Clear (colors)" = "Rõ nét";
+"Clear (colors)" = "Trong trẻo";
 "Open (count)" = "Đang mở";
 "Language" = "Ngôn ngữ";
 "Changes the next time OpenBoard opens." = "Áp dụng từ lần mở OpenBoard tiếp theo.";
